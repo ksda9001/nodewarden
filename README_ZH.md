@@ -24,6 +24,15 @@
   <a href="https://nodewarden.app">官方wiki</a>
 </p>
 
+## 从这里开始
+
+本仓库保留 [shuaiplus 的 NodeWarden](https://github.com/shuaiplus/NodeWarden) 实现，包括 Cloudflare Worker 服务端、网页密码库、数据库迁移和存储适配。
+
+- 先阅读下方能力对比和已测试客户端，明确兼容范围。
+- 新部署应使用独立实例验证后再导入实际数据；更新前备份。
+- 开发入口： [package.json](package.json)（Node.js 版本与命令）、`src/`（后端）、`webapp/`（前端）。
+- [安全政策](SECURITY.md)、[贡献指南](CONTRIBUTING.md)；顶部 Wiki 和发行版标识指向上游，不代表此分支已独立验证发布。
+
 > **免责声明**  
 > 本项目仅供学习与交流使用，请定期备份你的密码库。  
 > 本项目与 Bitwarden 官方无关，请不要向 Bitwarden 官方反馈 NodeWarden 的问题。
