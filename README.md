@@ -24,6 +24,15 @@
   <a href="https://nodewarden.app">Official wiki</a>
 </p>
 
+## Start here
+
+This repository contains the NodeWarden implementation by [shuaiplus](https://github.com/shuaiplus/NodeWarden), including the Cloudflare Worker backend, Web Vault frontend, migrations and storage adapters. Choose a section below according to what you need:
+
+- [Feature comparison](#feature-comparison-with-the-official-bitwarden-server) and [tested clients](#tested-clients): understand compatibility and scope.
+- [Visual deployment](#visual-quick-deploy) or [CLI deployment](#cli-deploy): provision a separate instance before importing real data.
+- [Updates](#how-to-update), [security policy](SECURITY.md) and [contributing](CONTRIBUTING.md): maintain the installation responsibly.
+- See [package.json](package.json) for the supported Node.js versions and scripts. `src/` is the Worker API and `webapp/` the client. The upstream wiki and release badges above refer to upstream, not a separately verified release of this fork.
+
 > **Disclaimer**  
 > This project is for learning and discussion purposes only. Please back up your vault regularly.  
 > This project is not affiliated with Bitwarden. Please do not report NodeWarden issues to the official Bitwarden team.
